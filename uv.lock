@@ -167,24 +167,10 @@ wheels = [
 
 [[package]]
 name = "datafordeler"
-version = "0.1.1"
-source = { git = "https://github.com/odense-rpa/datafordeler.git#8bc11a7877955a583860a0f42974f617144d92f4" }
+version = "1.0.0"
+source = { git = "https://github.com/odense-rpa/datafordeler.git?rev=485d7522e465f19ace00ab9399ac6a54e278745f#485d7522e465f19ace00ab9399ac6a54e278745f" }
 dependencies = [
-    { name = "dotenv" },
     { name = "httpx" },
-    { name = "pytest" },
-    { name = "ruff" },
-]
-
-[[package]]
-name = "dotenv"
-version = "0.9.9"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "python-dotenv" },
-]
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/b2/b7/545d2c10c1fc15e48653c91efde329a790f2eecfbbf2bd16003b5db2bab0/dotenv-0.9.9-py2.py3-none-any.whl", hash = "sha256:29cf74a087b31dafdb5a446b6d7e11cbce8ed2741540e2339c69fbef92c94ce9", size = 1892, upload-time = "2025-02-19T22:15:01.647Z" },
 ]
 
 [[package]]
@@ -393,7 +379,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "automation-server-client", git = "https://github.com/odense-rpa/automation-server-client.git?tag=v0.4.0" },
-    { name = "datafordeler", git = "https://github.com/odense-rpa/datafordeler.git" },
+    { name = "datafordeler", git = "https://github.com/odense-rpa/datafordeler.git?rev=485d7522e465f19ace00ab9399ac6a54e278745f" },
     { name = "httpx", specifier = ">=0.27.0" },
     { name = "kmd-nexus-client", git = "https://github.com/odense-rpa/nexus-client.git?rev=a93da4866c98bc6e8605989359b2db69f8bb5bdb" },
     { name = "odk-tools", git = "https://github.com/odense-rpa/odk-tools.git" },

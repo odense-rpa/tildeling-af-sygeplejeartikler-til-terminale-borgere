@@ -20,4 +20,4 @@ automation-server-client = { git = "https://github.com/odense-rpa/automation-ser
 kmd-nexus-client = { git = "https://github.com/odense-rpa/nexus-client.git", rev = "a93da4866c98bc6e8605989359b2db69f8bb5bdb" }
 odk-tools = { git = "https://github.com/odense-rpa/odk-tools.git" }
 sbsip = { git = "https://github.com/odense-rpa/sbsip.git" }
-datafordeler = { git = "https://github.com/odense-rpa/datafordeler.git" }
+datafordeler = { git = "https://github.com/odense-rpa/datafordeler.git", rev = "485d7522e465f19ace00ab9399ac6a54e278745f" }
